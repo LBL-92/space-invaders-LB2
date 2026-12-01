@@ -2,6 +2,11 @@
 
 Juego arcade 2D desarrollado en Python con [Pygame](https://www.pygame.org/). Actualmente es un prototipo de esquivar obstáculos que servirá de base para un juego de tipo *shoot 'em up* espacial.
 
+
+https://github.com/user-attachments/assets/6c330bda-6bd6-4542-8fc1-a9aae5abb306
+
+
+
 ## Características
 
 - Ventana de 800×600 a 60 FPS.
